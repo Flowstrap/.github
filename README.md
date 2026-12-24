@@ -1,24 +1,33 @@
-# Flowstrap 组织主页仓库模板（`Flowstrap/.github`）
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/assets/hero-light.svg" />
+    <img src="profile/assets/hero-dark.svg" width="100%" alt="Flowstrap" />
+  </picture>
+</div>
 
-本目录是可直接推送到 `https://github.com/Flowstrap/.github` 的完整组织主页仓库内容。
+# Flowstrap / .github
 
-## 目录结构
+此仓库用于托管 [Flowstrap](https://github.com/Flowstrap) GitHub 组织的公共主页与自动生成的深浅色 SVG 卡片。
 
-- `.github/workflows/refresh.yml`：每 6 小时及推送脚本时自动调用 GitHub API 刷新全部统计数据与深浅色 SVG（内置 `GITHUB_TOKEN`，零第三方依赖）。
-- `scripts/generate_org_profile.py`：实时读取组织下所有公开仓库、Star / Fork、最新版本标签、开源协议与源码语言占比，并重新生成 `profile/assets/*.svg` 与 `profile/README.md`。
-- `profile/README.md` 与 `profile/assets/`：GitHub 组织主页渲染入口与深浅色自适应 SVG 卡片。
+## 结构
 
-## 发布到 GitHub 组织主页
+- [`profile/README.md`](profile/README.md)：组织主页入口，按访问者系统主题自动切换深浅色卡片。
+- [`profile/assets/`](profile/assets/)：由脚本生成的 Material 3 Expressive 风格 SVG 卡片（含深色 / 浅色两套）。
+- [`scripts/generate_org_profile.py`](scripts/generate_org_profile.py)：基于 Python 标准库，从 GitHub API 读取组织仓库、Star / Fork、最新版本标签与语言占比并重新生成卡片。
+- [`.github/workflows/refresh.yml`](.github/workflows/refresh.yml)：每 6 小时自动运行一次，支持在 Actions 页面手动触发。
 
-1. 在 GitHub `Flowstrap` 组织下新建一个**公开仓库**，仓库名固定为 **`.github`**（不勾选初始化 README）。
-2. 在本目录（`d:\Code\flowstrap-ui\org-profile`）执行：
+## 本地运行
 
-```powershell
-git init -b main
-git add .
-git commit -m "feat: 初始化 Flowstrap M3E 组织主页与自动刷新工作流"
-git remote add origin https://github.com/Flowstrap/.github.git
-git push -u origin main
+```bash
+# 使用真实 GitHub API（推荐提供 GITHUB_TOKEN 以避免匿名限流）
+python scripts/generate_org_profile.py
+
+# 离线使用示例数据预览排版
+python scripts/generate_org_profile.py --offline
 ```
 
-3. 推送后，GitHub Actions 中的 **Refresh Organization Profile** 会自动运行一次，拉取真实组织数据并提交最新卡片；之后每 6 小时自动同步，也可在 Actions 页面随时手动触发。
+## 相关仓库
+
+- [Flowstrap/Flowstrap](https://github.com/Flowstrap/Flowstrap) — Windows 桌面端（Tauri 2 / Rust）
+- [Flowstrap/Flowstrap-Mobile](https://github.com/Flowstrap/Flowstrap-Mobile) — Android 移动端（Jetpack Compose / Kotlin）
