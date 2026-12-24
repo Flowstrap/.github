@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" fill="none">
+<style>
+  .title{opacity:0;transform:translateY(14px);animation:up .75s cubic-bezier(.38,1.21,.22,1) .04s both}
+  .chip{opacity:0;transform:translateY(10px);animation:up .7s cubic-bezier(.38,1.21,.22,1) both}
+  .c1{animation-delay:.24s}.c2{animation-delay:.34s}.c3{animation-delay:.44s}
+  .tag{opacity:0;animation:cycle 12s linear infinite}
+  .t1{animation-delay:0s}.t2{animation-delay:-4s}.t3{animation-delay:-8s}
+  .b1{animation:spin 56s linear infinite;transform-box:fill-box;transform-origin:center}
+  .b2{animation:bob 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  .b3{animation:drift 13s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes cycle{0%{opacity:0;transform:translateY(5px)}5%{opacity:1;transform:none}28%{opacity:1;transform:none}33%{opacity:0;transform:translateY(-5px)}100%{opacity:0}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-10px,6px)}}
+  @media (prefers-reduced-motion:reduce){
+    .title,.chip,.b1,.b2,.b3{animation:none;opacity:1;transform:none}
+    .tag{animation:none;opacity:0}.t1{opacity:1}
+  }
+</style>
+<clipPath id="hero-clip-light"><rect width="840" height="300" rx="30"/></clipPath>
+<g clip-path="url(#hero-clip-light)">
+  <rect width="840" height="300" rx="30" fill="#EEF6F8"/>
+  <path class="b1" d="M929.5 66.2 L927.3 71.5 L923.6 76.3 L918.9 80.4 L913.4 83.9 L907.6 87.0 L902.0 89.8 L896.9 92.5 L892.7 95.5 L889.3 99.0 L886.8 103.1 L885.0 108.1 L883.7 113.7 L882.5 119.8 L881.0 126.2 L879.0 132.4 L876.2 138.0 L872.6 142.8 L868.0 146.3 L862.6 148.5 L856.7 149.3 L850.4 148.9 L844.0 147.5 L837.8 145.6 L831.9 143.6 L826.4 141.9 L821.2 141.0 L816.4 141.1 L811.6 142.2 L806.9 144.5 L802.0 147.5 L796.8 151.0 L791.3 154.4 L785.5 157.4 L779.5 159.5 L773.6 160.2 L767.8 159.5 L762.5 157.3 L757.7 153.6 L753.6 148.9 L750.1 143.4 L747.0 137.6 L744.2 132.0 L741.5 126.9 L738.5 122.7 L735.0 119.3 L730.9 116.8 L725.9 115.0 L720.3 113.7 L714.2 112.5 L707.8 111.0 L701.6 109.0 L696.0 106.2 L691.2 102.6 L687.7 98.0 L685.5 92.6 L684.7 86.7 L685.1 80.4 L686.5 74.0 L688.4 67.8 L690.4 61.9 L692.1 56.4 L693.0 51.2 L692.9 46.4 L691.8 41.6 L689.5 36.9 L686.5 32.0 L683.0 26.8 L679.6 21.3 L676.6 15.5 L674.5 9.5 L673.8 3.6 L674.5 -2.2 L676.7 -7.5 L680.4 -12.3 L685.1 -16.4 L690.6 -19.9 L696.4 -23.0 L702.0 -25.7 L707.1 -28.5 L711.3 -31.5 L714.7 -35.0 L717.2 -39.1 L719.0 -44.1 L720.3 -49.7 L721.5 -55.8 L723.0 -62.2 L725.0 -68.4 L727.8 -74.0 L731.4 -78.8 L736.0 -82.3 L741.4 -84.5 L747.3 -85.3 L753.6 -84.9 L760.0 -83.5 L766.2 -81.6 L772.1 -79.6 L777.6 -77.9 L782.8 -77.0 L787.6 -77.1 L792.4 -78.2 L797.1 -80.5 L802.0 -83.5 L807.2 -87.0 L812.7 -90.4 L818.5 -93.4 L824.5 -95.5 L830.4 -96.2 L836.2 -95.5 L841.5 -93.3 L846.3 -89.6 L850.4 -84.9 L853.9 -79.4 L857.0 -73.6 L859.8 -68.0 L862.5 -62.9 L865.5 -58.7 L869.0 -55.3 L873.1 -52.8 L878.1 -51.0 L883.7 -49.7 L889.8 -48.5 L896.2 -47.0 L902.4 -45.0 L908.0 -42.2 L912.8 -38.6 L916.3 -34.0 L918.5 -28.6 L919.3 -22.7 L918.9 -16.4 L917.5 -10.0 L915.6 -3.8 L913.6 2.1 L911.9 7.6 L911.0 12.8 L911.1 17.6 L912.2 22.4 L914.5 27.1 L917.5 32.0 L921.0 37.2 L924.4 42.7 L927.4 48.5 L929.5 54.5 L930.2 60.4 Z" fill="#B5EBFF" opacity="0.56"/>
+  <path class="b2" d="M880.2 342.2 L874.1 346.8 L866.8 349.7 L858.9 350.9 L850.9 350.5 L843.2 349.1 L836.0 347.2 L829.5 345.2 L823.6 343.9 L818.0 343.4 L812.4 343.9 L806.5 345.2 L800.0 347.2 L792.8 349.1 L785.1 350.5 L777.1 350.9 L769.2 349.7 L761.9 346.8 L755.8 342.2 L751.2 336.1 L748.3 328.8 L747.1 320.9 L747.5 312.9 L748.9 305.2 L750.8 298.0 L752.8 291.5 L754.1 285.6 L754.6 280.0 L754.1 274.4 L752.8 268.5 L750.8 262.0 L748.9 254.8 L747.5 247.1 L747.1 239.1 L748.3 231.2 L751.2 223.9 L755.8 217.8 L761.9 213.2 L769.2 210.3 L777.1 209.1 L785.1 209.5 L792.8 210.9 L800.0 212.8 L806.5 214.8 L812.4 216.1 L818.0 216.6 L823.6 216.1 L829.5 214.8 L836.0 212.8 L843.2 210.9 L850.9 209.5 L858.9 209.1 L866.8 210.3 L874.1 213.2 L880.2 217.8 L884.8 223.9 L887.7 231.2 L888.9 239.1 L888.5 247.1 L887.1 254.8 L885.2 262.0 L883.2 268.5 L881.9 274.4 L881.4 280.0 L881.9 285.6 L883.2 291.5 L885.2 298.0 L887.1 305.2 L888.5 312.9 L888.9 320.9 L887.7 328.8 L884.8 336.1 Z" fill="#DFE0FF" opacity="0.52"/>
+  <path class="b3" d="M734.0 298.0 L733.6 300.4 L732.6 302.7 L731.0 304.8 L729.0 306.7 L726.8 308.4 L724.7 309.9 L722.8 311.4 L721.3 312.9 L720.2 314.5 L719.6 316.3 L719.4 318.4 L719.5 320.8 L719.6 323.4 L719.6 326.2 L719.4 328.9 L718.7 331.5 L717.6 333.8 L715.9 335.5 L713.8 336.7 L711.4 337.3 L708.8 337.4 L706.0 337.0 L703.3 336.4 L700.8 335.7 L698.5 335.1 L696.4 334.9 L694.5 335.0 L692.7 335.7 L690.9 336.9 L689.0 338.4 L687.1 340.1 L684.9 341.9 L682.6 343.4 L680.2 344.5 L677.7 345.0 L675.3 344.8 L673.1 343.9 L671.1 342.4 L669.4 340.4 L668.0 338.0 L666.8 335.5 L665.8 333.1 L664.7 330.9 L663.6 329.1 L662.3 327.7 L660.7 326.7 L658.7 326.0 L656.3 325.5 L653.7 325.1 L651.0 324.5 L648.4 323.6 L646.0 322.4 L644.1 320.8 L642.8 318.8 L642.0 316.5 L642.0 314.0 L642.5 311.4 L643.5 308.8 L644.7 306.3 L646.0 304.0 L647.0 301.9 L647.7 299.9 L648.0 298.0 L647.7 296.1 L647.0 294.1 L646.0 292.0 L644.7 289.7 L643.5 287.2 L642.5 284.6 L642.0 282.0 L642.0 279.5 L642.8 277.2 L644.1 275.2 L646.0 273.6 L648.4 272.4 L651.0 271.5 L653.7 270.9 L656.3 270.5 L658.7 270.0 L660.7 269.3 L662.3 268.3 L663.6 266.9 L664.7 265.1 L665.8 262.9 L666.8 260.5 L668.0 258.0 L669.4 255.6 L671.1 253.6 L673.1 252.1 L675.3 251.2 L677.7 251.0 L680.2 251.5 L682.6 252.6 L684.9 254.1 L687.1 255.9 L689.0 257.6 L690.9 259.1 L692.7 260.3 L694.5 261.0 L696.4 261.1 L698.5 260.9 L700.8 260.3 L703.3 259.6 L706.0 259.0 L708.8 258.6 L711.4 258.7 L713.8 259.3 L715.9 260.5 L717.6 262.2 L718.7 264.5 L719.4 267.1 L719.6 269.8 L719.6 272.6 L719.5 275.2 L719.4 277.6 L719.6 279.7 L720.2 281.5 L721.3 283.1 L722.8 284.6 L724.7 286.1 L726.8 287.6 L729.0 289.3 L731.0 291.2 L732.6 293.3 L733.6 295.6 Z" fill="#CCE6EE" opacity="0.62"/>
+  
+  <defs>
+    <path id="fb-hero-light" d="M -140 -8 L -140 -106 A 34 34 0 0 1 -106 -140 L 106 -140 A 34 34 0 0 1 140 -106 L 140 -38 Q 140 -26 128 -26 C 92 -26 86 12 56 12 Q 45 12 45 0 L 45 -35 A 10 10 0 0 0 35 -45 L -35 -45 A 10 10 0 0 0 -45 -35 Q -45 -34 -56 -34 C -86 -34 -92 4 -128 4 Q -140 4 -140 -8 Z"/>
+    <clipPath id="uc-hero-light"><use href="#fb-hero-light"/></clipPath>
+    <clipPath id="lc-hero-light"><use href="#fb-hero-light" transform="rotate(180)"/></clipPath>
+    <path id="fc-hero-light" d="M -148 -68 C -104 -68 -86 -108 -34 -108 C 26 -108 62 -76 148 -78 L 148 -148 L -148 -148 Z"/>
+  </defs>
+  <g transform="translate(146 150) scale(0.4150)">
+    <g transform="rotate(14)" fill="#B5EBFF">
+      <rect x="-198" y="-198" width="396" height="396" rx="108"/>
+      <rect x="-198" y="-198" width="396" height="396" rx="108" transform="rotate(45)"/>
+    </g>
+    <g transform="rotate(14)" fill="#D9F5FF">
+      <rect x="-166" y="-166" width="332" height="332" rx="90"/>
+      <rect x="-166" y="-166" width="332" height="332" rx="90" transform="rotate(45)"/>
+    </g>
+    <g transform="rotate(14) scale(0.96)">
+      <g clip-path="url(#uc-hero-light)">
+        <rect x="-150" y="-150" width="300" height="300" fill="#00687B"/>
+        <use href="#fc-hero-light" fill="#0089A3"/>
+      </g>
+      <g clip-path="url(#lc-hero-light)">
+        <rect x="-150" y="-150" width="300" height="300" fill="#009CB8"/>
+        <use href="#fc-hero-light" transform="rotate(180)" fill="#2FC0DE"/>
+      </g>
+    </g>
+  </g>
+  <text class="title" x="278" y="122" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="58" font-weight="800" letter-spacing="-1.6" fill="#151D1F">Flowstrap</text>
+  <text class="tag t1" x="278" y="164" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19.5" font-weight="500" fill="#3E494C">Material 3 Expressive 风格的 Roblox 启动器</text><text class="tag t2" x="278" y="164" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19.5" font-weight="500" fill="#3E494C">桌面端与 Android 移动端双端开源项目</text><text class="tag t3" x="278" y="164" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19.5" font-weight="500" fill="#3E494C">莫奈动态配色 · Mods 管理 · 游戏内叠加层</text>
+  <g class="chip c1"><rect x="278" y="204" width="193" height="40" rx="20" fill="#B5EBFF"/><g transform="translate(291.0 215.5) scale(0.7083)" fill="none" stroke="#00687B" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#00687B"><rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M8 21h8M12 17v4"/></g><text x="315" y="229" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#001F26">Windows · Tauri 2</text></g><g class="chip c2"><rect x="481" y="204" width="193" height="40" rx="20" fill="#DFE0FF"/><g transform="translate(494.0 215.5) scale(0.7083)" fill="none" stroke="#565B82" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#565B82"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g><text x="518" y="229" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#151A3D">Android · Compose</text></g><g class="chip c3"><rect x="684" y="204" width="144" height="40" rx="20" fill="#CCE6EE"/><g transform="translate(697.0 215.5) scale(0.7083)" fill="none" stroke="#4A6268" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#4A6268"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g><text x="721" y="229" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" font-weight="650" fill="#072026">GPL-3.0 开源</text></g>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="294" viewBox="0 0 840 294" fill="none">
+<style>
+  .pr{opacity:0;transform:translateY(12px);animation:up .75s cubic-bezier(.38,1.21,.22,1) both}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.pr{animation:none;opacity:1;transform:none}}
+</style>
+<rect width="840" height="294" rx="30" fill="#151C1E"/>
+<path d="M71.3 55.3 L71.0 56.2 L70.4 57.0 L69.7 57.7 L68.8 58.4 L67.9 58.9 L66.9 59.4 L66.1 59.9 L65.4 60.4 L64.9 61.0 L64.5 61.7 L64.2 62.5 L63.9 63.5 L63.7 64.5 L63.5 65.5 L63.2 66.5 L62.7 67.5 L62.1 68.3 L61.3 68.9 L60.4 69.2 L59.5 69.4 L58.4 69.4 L57.4 69.2 L56.3 68.9 L55.3 68.6 L54.4 68.4 L53.6 68.3 L52.7 68.3 L51.9 68.5 L51.2 68.9 L50.3 69.4 L49.5 69.9 L48.6 70.5 L47.6 71.0 L46.6 71.3 L45.6 71.5 L44.7 71.3 L43.8 71.0 L43.0 70.4 L42.3 69.7 L41.6 68.8 L41.1 67.9 L40.6 66.9 L40.1 66.1 L39.6 65.4 L39.0 64.9 L38.3 64.5 L37.5 64.2 L36.5 63.9 L35.5 63.7 L34.5 63.5 L33.5 63.2 L32.5 62.7 L31.7 62.1 L31.1 61.3 L30.8 60.4 L30.6 59.5 L30.6 58.4 L30.8 57.4 L31.1 56.3 L31.4 55.3 L31.6 54.4 L31.7 53.6 L31.7 52.7 L31.5 51.9 L31.1 51.2 L30.6 50.3 L30.1 49.5 L29.5 48.6 L29.0 47.6 L28.7 46.6 L28.5 45.6 L28.7 44.7 L29.0 43.8 L29.6 43.0 L30.3 42.3 L31.2 41.6 L32.1 41.1 L33.1 40.6 L33.9 40.1 L34.6 39.6 L35.1 39.0 L35.5 38.3 L35.8 37.5 L36.1 36.5 L36.3 35.5 L36.5 34.5 L36.8 33.5 L37.3 32.5 L37.9 31.7 L38.7 31.1 L39.6 30.8 L40.5 30.6 L41.6 30.6 L42.6 30.8 L43.7 31.1 L44.7 31.4 L45.6 31.6 L46.4 31.7 L47.3 31.7 L48.1 31.5 L48.8 31.1 L49.7 30.6 L50.5 30.1 L51.4 29.5 L52.4 29.0 L53.4 28.7 L54.4 28.5 L55.3 28.7 L56.2 29.0 L57.0 29.6 L57.7 30.3 L58.4 31.2 L58.9 32.1 L59.4 33.1 L59.9 33.9 L60.4 34.6 L61.0 35.1 L61.7 35.5 L62.5 35.8 L63.5 36.1 L64.5 36.3 L65.5 36.5 L66.5 36.8 L67.5 37.3 L68.3 37.9 L68.9 38.7 L69.2 39.6 L69.4 40.5 L69.4 41.6 L69.2 42.6 L68.9 43.7 L68.6 44.7 L68.4 45.6 L68.3 46.4 L68.3 47.3 L68.5 48.1 L68.9 48.8 L69.4 49.7 L69.9 50.5 L70.5 51.4 L71.0 52.4 L71.3 53.4 L71.5 54.4 Z" fill="#2E464D"/>
+<g transform="translate(40.0 40.0) scale(0.8333)" fill="none" stroke="#B2CBD2" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#B2CBD2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></g>
+<text x="86" y="57" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="22" font-weight="750" fill="#E0E3E5">核心项目</text>
+<text x="192" y="56" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13.5" fill="#889296">自动读取组织下公开仓库、最新版本与 Star 数</text>
+
+  <g class="pr" style="animation-delay:0.08s">
+    <rect x="28" y="94" width="384" height="172" rx="24" fill="#1E2629"/>
+    <rect x="44" y="112" width="38" height="38" rx="13" fill="#004E5D"/>
+    <g transform="translate(53.5 121.5) scale(0.7917)" fill="none" stroke="#5CD5EE" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#5CD5EE"><rect x="2" y="3" width="20" height="14" rx="2.5"/><path d="M8 21h8M12 17v4"/></g>
+    <text x="92" y="137" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19.5" font-weight="750" fill="#E0E3E5">Flowstrap</text>
+    <rect x="258" y="118" width="136" height="28" rx="14" fill="#004E5D"/>
+    <text x="326.0" y="136.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#B5EBFF" text-anchor="middle">Windows 10 / 11</text>
+    <text x="48" y="178" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#BEC8CB">基于 Tauri 2 与 Rust 打造的桌面端启动器，</text>
+    <text x="48" y="201" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#BEC8CB">支持多账号、Mods、FastFlags、叠加层与即时回放。</text>
+    <circle cx="53" cy="240" r="5" fill="#E6A377"/>
+    <text x="65" y="244.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#BEC8CB">Rust</text>
+    <rect x="154" y="226" width="109" height="26" rx="13" fill="#283236"/>
+    <text x="208.5" y="243" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BEC8CB" text-anchor="middle">v0.1.8-alpha</text>
+    <text x="392" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">0 Stars</text>
+  </g>
+  <g class="pr" style="animation-delay:0.18s">
+    <rect x="428" y="94" width="384" height="172" rx="24" fill="#1E2629"/>
+    <rect x="444" y="112" width="38" height="38" rx="13" fill="#3D4163"/>
+    <g transform="translate(453.5 121.5) scale(0.7917)" fill="none" stroke="#C1C3EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" color="#C1C3EB"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
+    <text x="492" y="137" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="19.5" font-weight="750" fill="#E0E3E5">Flowstrap-Mobile</text>
+    <rect x="681" y="118" width="113" height="28" rx="14" fill="#3D4163"/>
+    <text x="737.5" y="136.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="#E0E0FF" text-anchor="middle">Android 7.0+</text>
+    <text x="448" y="178" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#BEC8CB">使用 Jetpack Compose 打造的移动端启动器，</text>
+    <text x="448" y="201" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" fill="#BEC8CB">支持双服切换、悬浮叠加层、Root Mods 与好友监测。</text>
+    <circle cx="453" cy="240" r="5" fill="#C1C3EB"/>
+    <text x="465" y="244.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#BEC8CB">Kotlin</text>
+    <rect x="554" y="226" width="56" height="26" rx="13" fill="#283236"/>
+    <text x="582.0" y="243" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BEC8CB" text-anchor="middle">开发中</text>
+    <text x="792" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">0 Stars</text>
+  </g>
+</svg>

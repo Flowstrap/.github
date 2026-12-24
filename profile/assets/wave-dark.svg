@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="108" viewBox="0 0 840 108" fill="none">
+<style>
+  .w1{animation:flow 14s linear infinite}
+  .w2{animation:flow 9.5s linear infinite}
+  .w3{animation:flow 7s linear infinite}
+  @keyframes flow{from{transform:translateX(0)}to{transform:translateX(-420px)}}
+  @media (prefers-reduced-motion:reduce){.w1,.w2,.w3{animation:none}}
+</style>
+<clipPath id="wave-clip-dark"><rect width="840" height="108" rx="30"/></clipPath>
+<g clip-path="url(#wave-clip-dark)">
+  <rect width="840" height="108" fill="#151C1E"/>
+  <path class="w1" d="M0 44 Q 105 16 210 44 T 420 44 T 630 44 T 840 44 T 1050 44 T 1260 44 V 108 H 0 Z" fill="#003A46"/>
+  <path class="w2" d="M0 60 Q 105 34 210 60 T 420 60 T 630 60 T 840 60 T 1050 60 T 1260 60 V 108 H 0 Z" fill="#005363"/>
+  <path class="w3" d="M0 78 Q 105 58 210 78 T 420 78 T 630 78 T 840 78 T 1050 78 T 1260 78 V 108 H 0 Z" fill="#32B8D6"/>
+</g>
+</svg>
