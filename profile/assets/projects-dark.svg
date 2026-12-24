@@ -23,7 +23,7 @@
     <text x="65" y="244.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#BEC8CB">Rust</text>
     <rect x="154" y="226" width="109" height="26" rx="13" fill="#283236"/>
     <text x="208.5" y="243" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BEC8CB" text-anchor="middle">v0.1.8-alpha</text>
-    <text x="392" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">0 Stars</text>
+    <text x="392" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">3 Stars</text>
   </g>
   <g class="pr" style="animation-delay:0.18s">
     <rect x="428" y="94" width="384" height="172" rx="24" fill="#1E2629"/>
@@ -38,6 +38,6 @@
     <text x="465" y="244.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#BEC8CB">Kotlin</text>
     <rect x="554" y="226" width="56" height="26" rx="13" fill="#283236"/>
     <text x="582.0" y="243" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BEC8CB" text-anchor="middle">开发中</text>
-    <text x="792" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">0 Stars</text>
+    <text x="792" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">1 Stars</text>
   </g>
 </svg>
