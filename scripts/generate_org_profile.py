@@ -512,14 +512,14 @@ def render_hero(c, data, mode):
 def render_overview(c, data, mode):
     W, H = 840, 326
     stars_val = f"{data['stars']:,}"
-    forks_sub = f"{data['forks']:,} Forks" if data["forks"] > 0 else "持续更新"
+    forks_sub = f"{data['forks']:,} Forks" if data["forks"] > 0 else ""
     release_label = "最新版本"
     release_sub = data["latest_release_repo"][:14]
     metrics = [
         ("repo", str(data["repos_count"]), "公开仓库", "Windows · Android", c["primary_c"], c["on_primary_c"], c["surface"], c["primary"]),
         ("star", stars_val, "组织 Star", forks_sub, c["surface"], c["on_bg"], c["primary_c"], c["primary"]),
         ("tag", data["latest_release"], release_label, release_sub, c["surface"], c["on_bg"], c["secondary_c"], c["secondary"]),
-        ("shield", data["license"], "开源协议", "自由透明共建", c["tertiary_c"], c["on_tertiary_c"], c["surface"], c["tertiary"]),
+        ("shield", data["license"], "开源协议", "", c["tertiary_c"], c["on_tertiary_c"], c["surface"], c["tertiary"]),
     ]
 
     tile_parts = []
@@ -530,6 +530,11 @@ def render_overview(c, data, mode):
         val_y = ty + (39 if len(val) <= 7 else 37)
         sub_fg = title_fg if tile_bg != c["surface"] else c["muted"]
         sub_op = "0.78" if tile_bg != c["surface"] else "1"
+        sub_el = (
+            f'<text x="{tx + 180}" y="{ty + 72}" font-family="{FONT_SANS}" font-size="11.5" fill="{sub_fg}" opacity="{sub_op}" text-anchor="end">{esc(sub)}</text>'
+            if sub
+            else ""
+        )
         tile_parts.append(
             f'<g class="tile t{i+1}">'
             f'<rect x="{tx}" y="{ty}" width="196" height="94" rx="24" fill="{tile_bg}"/>'
@@ -537,13 +542,13 @@ def render_overview(c, data, mode):
             f'{icon_svg(ico, tx + 22, ty + 22, 18, ico_fg)}'
             f'<text x="{tx + 58}" y="{val_y}" font-family="{FONT_SANS}" font-size="{fs}" font-weight="800" fill="{title_fg}">{esc(val)}</text>'
             f'<text x="{tx + 16}" y="{ty + 72}" font-family="{FONT_SANS}" font-size="12.5" font-weight="650" fill="{title_fg}" opacity="0.9">{esc(label)}</text>'
-            f'<text x="{tx + 180}" y="{ty + 72}" font-family="{FONT_SANS}" font-size="11.5" fill="{sub_fg}" opacity="{sub_op}" text-anchor="end">{esc(sub)}</text>'
+            f'{sub_el}'
             f'</g>'
         )
 
     langs = data["langs"][:6]
     total = sum(v for _, v in langs) or 1
-    bar_x, bar_y, bar_w = 478, 150, 312
+    bar_x, bar_y, bar_w = 478, 144, 312
     cur_x = float(bar_x)
     bar_parts = []
     legend_parts = []
@@ -562,7 +567,7 @@ def render_overview(c, data, mode):
         col_i = i % 2
         row_i = i // 2
         lx = 478 + col_i * 164
-        ly = 192 + row_i * 25
+        ly = 188 + row_i * 26
         legend_parts.append(
             f'<circle cx="{lx + 5}" cy="{ly - 4}" r="4.5" fill="{col}"/>'
             f'<text x="{lx + 16}" y="{ly}" font-family="{FONT_SANS}" font-size="13" font-weight="600" fill="{c["on_bg"]}">{esc(name)}</text>'
@@ -579,9 +584,6 @@ def render_overview(c, data, mode):
         )
         sx += pw + 8
 
-    stamp = f"自动同步 · {data['updated_at']}"
-    stamp_w = int(round(sum(12.5 if ord(ch) > 127 else 7.4 for ch in stamp) + 26))
-
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" fill="none">
 <style>
   .tile{{opacity:0;transform:translateY(10px);animation:up .7s cubic-bezier(.38,1.21,.22,1) both}}
@@ -595,12 +597,9 @@ def render_overview(c, data, mode):
 <path d="{scalloped(50, 50, 8, 22, 18.5, 14)}" fill="{c['primary_c']}"/>
 {icon_svg("dashboard", 40, 40, 20, c["primary"])}
 <text x="86" y="57" font-family="{FONT_SANS}" font-size="22" font-weight="750" fill="{c['on_bg']}">组织概览</text>
-<rect x="{812 - stamp_w}" y="34" width="{stamp_w}" height="32" rx="16" fill="{c['surface']}"/>
-<text x="{812 - stamp_w / 2:.1f}" y="54.5" font-family="{FONT_MONO}" font-size="12" font-weight="600" fill="{c['muted']}" text-anchor="middle">{esc(stamp)}</text>
 {''.join(tile_parts)}
 <rect x="456" y="94" width="356" height="200" rx="24" fill="{c['surface']}"/>
-<text x="478" y="124" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{c['on_bg']}">技术栈与语言分布</text>
-<text x="478" y="140" font-family="{FONT_SANS}" font-size="12" fill="{c['muted']}">实时汇总组织下公开仓库源码占比</text>
+<text x="478" y="128" font-family="{FONT_SANS}" font-size="16" font-weight="700" fill="{c['on_bg']}">技术栈与语言分布</text>
 {''.join(bar_parts)}
 {''.join(legend_parts)}
 {''.join(stack_parts)}
@@ -665,7 +664,6 @@ def render_projects(c, data, mode):
 <path d="{scalloped(50, 50, 8, 22, 18.5, 14)}" fill="{c['secondary_c']}"/>
 {icon_svg("layers", 40, 40, 20, c["secondary"])}
 <text x="86" y="57" font-family="{FONT_SANS}" font-size="22" font-weight="750" fill="{c['on_bg']}">核心项目</text>
-<text x="192" y="56" font-family="{FONT_SANS}" font-size="13.5" fill="{c['muted']}">自动读取组织下公开仓库、最新版本与 Star 数</text>
 {''.join(card_parts)}
 </svg>"""
 
@@ -717,7 +715,6 @@ def render_highlights(c, mode):
 <path d="{scalloped(50, 50, 8, 22, 18.5, 14)}" fill="{c['tertiary_c']}"/>
 {icon_svg("sparkles", 40, 40, 20, c["tertiary"])}
 <text x="86" y="57" font-family="{FONT_SANS}" font-size="22" font-weight="750" fill="{c['on_bg']}">功能亮点</text>
-<text x="192" y="56" font-family="{FONT_SANS}" font-size="13.5" fill="{c['muted']}">克制的纯色色阶、实体物理弹簧动效与高可读性层级</text>
 {''.join(parts)}
 </svg>"""
 
