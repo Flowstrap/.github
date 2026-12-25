@@ -37,6 +37,6 @@
     <text x="465" y="244.5" font-family="'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#BEC8CB">Kotlin</text>
     <rect x="554" y="226" width="64" height="26" rx="13" fill="#283236"/>
     <text x="586.0" y="243" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#BEC8CB" text-anchor="middle">v0.1.0</text>
-    <text x="792" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">2 Stars</text>
+    <text x="792" y="244.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#889296" text-anchor="end">3 Stars</text>
   </g>
 </svg>
