@@ -43,6 +43,7 @@
 <p>
   <a href="https://github.com/Flowstrap/Flowstrap"><strong>Windows 桌面端</strong></a> ·
   <a href="https://github.com/Flowstrap/Flowstrap-Mobile"><strong>Android 移动端</strong></a> ·
+  <a href="https://flowstrap.app">官方网站</a> ·
   <a href="https://github.com/Flowstrap/Flowstrap/releases">下载安装包</a> ·
   <a href="https://github.com/Flowstrap/Flowstrap/discussions">社区讨论</a> ·
   <a href="https://github.com/Flowstrap/Flowstrap/issues">问题反馈</a>
